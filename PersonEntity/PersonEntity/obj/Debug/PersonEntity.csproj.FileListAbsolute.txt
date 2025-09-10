@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\PersonEntity.dll
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\PersonEntity.pdb
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.Properties.Resources.resources
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.dll
+C:\Users\Administrator\source\repos\New practice\PersonEntity\PersonEntity\obj\Debug\PersonEntity.pdb

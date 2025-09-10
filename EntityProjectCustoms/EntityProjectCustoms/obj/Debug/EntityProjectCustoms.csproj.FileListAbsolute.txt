@@ -1,0 +1,6 @@
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\bin\Debug\EntityProjectCustoms.dll
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\bin\Debug\EntityProjectCustoms.pdb
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\obj\Debug\EntityProjectCustoms.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\obj\Debug\EntityProjectCustoms.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\obj\Debug\EntityProjectCustoms.dll
+C:\Users\Administrator\source\repos\New practice\EntityProjectCustoms\EntityProjectCustoms\obj\Debug\EntityProjectCustoms.pdb
